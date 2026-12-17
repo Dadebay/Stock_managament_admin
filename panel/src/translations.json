@@ -1,0 +1,358 @@
+{
+"add": [
+"Goş",
+"Добавить"
+],
+"addClientSubtitle": [
+"Täze ulanyjynyň maglumatlaryny giriziň",
+"Введите данные нового пользователя"
+],
+"addData": [
+"Maglumat goş",
+"Добавить данные"
+],
+"addExpence": [
+"Çykdaýjy goş",
+"Добавить расход"
+],
+"added": [
+"Goşuldy",
+"Добавлено"
+],
+"address": [
+"Salgysy",
+"Адрес"
+],
+"admin": [
+"Admin",
+"Админ"
+],
+"agree": [
+"Tassyklamak",
+"Подтвердить"
+],
+"allYears": [
+"Ählisi",
+"Все"
+],
+"brand": [
+"Brand",
+"Бренд"
+],
+"brands": [
+"Brendler",
+"Бренды"
+],
+"cancel": [
+"Ýatyr",
+"Отмена"
+],
+"canceled": [
+"Ýatyryldy",
+"Отменено"
+],
+"category": [
+"Kategoriýa",
+"Категория"
+],
+"changesUpdated": [
+"Maglumatlar üýtgedildi",
+"Данные изменены"
+],
+"clientAddress": [
+"Müşderiniň salgysy",
+"Адрес клиента"
+],
+"clientName": [
+"Müşderiniň ady",
+"Имя клиента"
+],
+"clients": [
+"Müşderiler",
+"Клиенты"
+],
+"cost": [
+"Jemi çykdaýjy",
+"Общие затраты"
+],
+"costPrice": [
+"Satyn alynan bahasy",
+"Себестоимость"
+],
+"count": [
+"Haryt sany",
+"Количество товара"
+],
+"coupon": [
+"Kupon",
+"Купон"
+],
+"createOrder": [
+"Sargyt döretmek",
+"Создать заказ"
+],
+"date": [
+"Sene :",
+"Дата :"
+],
+"deleteWarning": [
+"Bu hereketi yzyna gaýtaryp bolmaz.",
+"Это действие нельзя отменить."
+],
+"deleted": [
+"Pozuldy",
+"Удалено"
+],
+"description": [
+"Düşündiriş",
+"Описание"
+],
+"discount": [
+"Arzanladyş",
+"Скидка"
+],
+"done": [
+"Taýýar",
+"Готово"
+],
+"edit": [
+"Üýtget",
+"Изменить"
+],
+"editClientSubtitle": [
+"Ulanyjynyň maglumatlaryny üýtgediň",
+"Измените данные пользователя"
+],
+"editExpence": [
+"Çykdaýjyny üýtget",
+"Изменить расход"
+],
+"error": [
+"Ýalňyşlyk ýüze çykdy täzeden synanşyň",
+"Произошла ошибка, попробуйте снова"
+],
+"expences": [
+"Çykdaýjylar",
+"Расходы"
+],
+"expences_name": [
+"Çykdaýjy ady",
+"Название расхода"
+],
+"filter": [
+"Filter",
+"Фильтр"
+],
+"gaplama": [
+"Gaplama",
+"Упаковка"
+],
+"gramm": [
+"Gram",
+"Грамм"
+],
+"home": [
+"Baş sahypa",
+"Главная"
+],
+"location": [
+"Haryt salgysy",
+"Адрес товара"
+],
+"log_out": [
+"Ulgamdan çyk",
+"Выйти"
+],
+"login": [
+"Ulgama gir",
+"Войти"
+],
+"loginErrorFillBlanks": [
+"Boş ýerleri doldurmagyňyzy haýyş edýäris",
+"Пожалуйста, заполните пустые поля"
+],
+"loginSubtitle": [
+"Ulgama girmek üçin ulanyjy maglumatlary doly we dogry şekilde dolduryň",
+"Для входа в систему заполните данные пользователя полностью и правильно"
+],
+"logs": [
+"Log ýazgylary",
+"Логи"
+],
+"material": [
+"Materialy",
+"Материал"
+],
+"name": [
+"Ady",
+"Название"
+],
+"navAdmin": [
+"Dolandyryş",
+"Управление"
+],
+"navMain": [
+"Menýu",
+"Меню"
+],
+"netProfit": [
+"Jemi gazanç",
+"Чистая прибыль"
+],
+"no": [
+"Ýok",
+"Нет"
+],
+"noConnection3": [
+"Täzeden synanş",
+"Попробовать снова"
+],
+"noData": [
+"Maglumat ýüklenmedi, täzeden synanşyň",
+"Данные не загружены, попробуйте снова"
+],
+"note": [
+"Bellik",
+"Примечание"
+],
+"order": [
+"Sargyt",
+"Заказ"
+],
+"orderCount": [
+"Sargyt sany",
+"Количество заказов"
+],
+"orderName": [
+"Sargyt ady",
+"Название заказа"
+],
+"orders": [
+"Sargytlarym",
+"Мои заказы"
+],
+"package": [
+"Gaplama",
+"Упаковка"
+],
+"password": [
+"Parol",
+"Пароль"
+],
+"phone": [
+"Telefon belgisi",
+"Номер телефона"
+],
+"places": [
+"Dükanlarymyz",
+"Наши магазины"
+],
+"preparing": [
+"Taýýarlanýar",
+"Готовится"
+],
+"price": [
+"Bahasy :",
+"Цена :"
+],
+"product": [
+"Haryt",
+"Товар"
+],
+"productName": [
+"Haryt ady",
+"Название товара"
+],
+"products": [
+"Harytlar",
+"Товары"
+],
+"purchases": [
+"Satyn almalar",
+"Закупки"
+],
+"quantity": [
+"Sany",
+"Количество"
+],
+"readyToShip": [
+"Eltmäge taýýar",
+"Готово к отправке"
+],
+"refund": [
+"Yzyna gaýtaryldy",
+"Возвращено"
+],
+"sales": [
+"Sargytlar",
+"Заказы"
+],
+"salesChart": [
+"Satylan harytlar",
+"Проданные товары"
+],
+"save": [
+"Ýatda sakla",
+"Сохранить"
+],
+"saving": [
+"Ýatda saklanýar...",
+"Сохраняется..."
+],
+"search": [
+"Gözleg",
+"Поиск"
+],
+"selectProducts": [
+"Harytlar saýlaň",
+"Выберите товары"
+],
+"sellPrice": [
+"Satylýan bahasy",
+"Цена продажи"
+],
+"shipped": [
+"Eltildi",
+"Доставлено"
+],
+"status": [
+"Ýagdaýy",
+"Статус"
+],
+"sumCostChart": [
+"Haryt çykdaýjylary",
+"Расходы на товары"
+],
+"sumPrice": [
+"Jemi söwda",
+"Общая сумма продаж"
+],
+"superUserSubtitle": [
+"Ähli bölümlere doly rugsat",
+"Полный доступ ко всем разделам"
+],
+"totalIncome": [
+"Jemi girdeji",
+"Общий доход"
+],
+"userName": [
+"Ulanyjy ady",
+"Имя пользователя"
+],
+"userpassword": [
+"Ulanyjy paroly",
+"Пароль пользователя"
+],
+"users": [
+"Ulanyjylar",
+"Пользователи"
+],
+"waitMyMan": [
+"Garaşyň",
+"Подождите"
+],
+"yes": [
+"Hawwa",
+"Да"
+]
+}
