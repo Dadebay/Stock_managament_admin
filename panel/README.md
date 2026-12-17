@@ -1,8 +1,6 @@
 # Kümüş Stock Admin (Vue)
 
-Vue 3 version of the admin panel. The Flutter panel in the repository root is unchanged.
-
-The server shows this panel. `deploy/deploy_panel.sh` publishes it; `deploy/deploy_web.sh` would replace it with the Flutter one.
+The admin panel, published with `deploy/deploy_panel.sh`.
 
 ```bash
 npm install
